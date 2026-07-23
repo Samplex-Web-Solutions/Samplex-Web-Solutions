@@ -1,5 +1,11 @@
-# 💫 About Me:
-# 👨‍💻 About Me<br><br>🔭 I'm currently working on an AI-powered Pension Fraud Detection System and SBLUXE, a luxury jewellery e-commerce platform.<br><br>👯 I'm looking to collaborate on React.js, Next.js, Full-Stack JavaScript, Open Source, and AI-powered web applications.<br><br>🤝 I'm looking for help with system architecture, AI integration, and building scalable enterprise applications.<br><br>🌱 I'm currently learning Nest.JS, advanced backend architecture, and scalable application development.<br><br>💬 Ask me about React.js, Next.js, JavaScript, Tailwind CSS, Node.js, Express.js, REST APIs, Recharts, Supabase, and frontend architecture.<br><br>⚡ Fun fact: I enjoy turning complex ideas into clean, user-friendly web applications and I'm always exploring new technologies to improve my craft.
+<h3>💫 About Me:</h3>
+
+<p>🔭 I'm currently working on an AI-powered Pension Fraud Detection System and SBLUXE, a luxury jewellery e-commerce platform.</p>
+<p>👯 I'm looking to collaborate on React.js, Next.js, Full-Stack JavaScript, Open Source, and AI-powered web applications.</p>
+<p>🤝 I'm looking for help with system architecture, AI integration, and building scalable enterprise applications.</p>
+<p>🌱 I'm currently learning Nest.JS, advanced backend architecture, and scalable application development.</p>
+<p>💬 Ask me about React.js, Next.js, JavaScript, Tailwind CSS, Node.js, Express.js, REST APIs, Recharts, Supabase, and frontend architecture.</p>
+<p>⚡ Fun fact: I enjoy turning complex ideas into clean, user-friendly web applications and I'm always exploring new technologies to improve my craft.</p>
 
 
 ## 🌐 Socials:
